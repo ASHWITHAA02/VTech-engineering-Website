@@ -1,0 +1,107 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary-bg: #101719;
+  --secondary-bg: #193B3A;
+  --accent-cyan: #36D5D0;
+  --metallic-silver: #B9C5C5;
+  --soft-mint: #A5E8D5;
+  --pure-white: #F5F7F6;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #101719;
+  color: #F5F7F6;
+}
+
+body {
+  background-color: #101719;
+  color: #F5F7F6;
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  overflow-x: hidden;
+  min-height: 100vh;
+}
+
+/* Custom Industrial Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #101719;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #193B3A;
+  border-radius: 4px;
+  border: 1px solid rgba(54, 213, 208, 0.2);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #36D5D0;
+}
+
+/* Glassmorphism Classes */
+.glass-panel {
+  background: rgba(25, 59, 58, 0.35);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(54, 213, 208, 0.15);
+}
+
+.glass-panel-hover {
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.glass-panel-hover:hover {
+  background: rgba(25, 59, 58, 0.55);
+  border-color: rgba(54, 213, 208, 0.45);
+  box-shadow: 0 10px 30px -10px rgba(54, 213, 208, 0.25);
+  transform: translateY(-3px);
+}
+
+/* Subtle Technical Grid Background */
+.bg-tech-grid {
+  background-image: 
+    linear-gradient(to right, rgba(54, 213, 208, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(54, 213, 208, 0.04) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+.bg-tech-dots {
+  background-image: radial-gradient(rgba(54, 213, 208, 0.12) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+/* Metallic Text Effect */
+.text-metallic {
+  background: linear-gradient(180deg, #FFFFFF 0%, #B9C5C5 60%, #7A8C8C 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.text-cyan-glow {
+  color: #36D5D0;
+  text-shadow: 0 0 12px rgba(54, 213, 208, 0.4);
+}
+
+/* Glow Borders */
+.border-glow-cyan {
+  border-color: rgba(54, 213, 208, 0.35);
+  box-shadow: 0 0 15px rgba(54, 213, 208, 0.2);
+}
+
+/* Reduced Motion Support */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  ::before,
+  ::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

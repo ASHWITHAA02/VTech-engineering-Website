@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="silverGrad2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="50%" stop-color="#B9C5C5" />
+      <stop offset="100%" stop-color="#7A8C8C" />
+    </linearGradient>
+    <filter id="glow2" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="1.5" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+  <polygon points="32,3 59,18 59,46 32,61 5,46 5,18" fill="#101719" stroke="#36D5D0" stroke-width="2.5" />
+  <polygon points="32,7 55,20 55,44 32,57 9,44 9,20" fill="#193B3A" opacity="0.65" />
+  <path d="M15,20 L27,48 L37,48 L49,20 L41,20 L32,40 L23,20 Z" fill="url(#silverGrad2)" />
+  <path d="M13,20 L51,20 L51,25 L35,25 L35,48 L29,48 L29,25 L13,25 Z" fill="#36D5D0" opacity="0.95" filter="url(#glow2)" />
+  <circle cx="32" cy="51" r="2.5" fill="#36D5D0" />
+</svg>
